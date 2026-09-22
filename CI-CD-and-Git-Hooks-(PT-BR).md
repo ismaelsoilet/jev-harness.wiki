@@ -256,7 +256,7 @@ permissions:
   id-token: write      # Publicação confiável npm via OIDC (proveniência Sigstore)
 
 jobs:
-  # ── Preflight: verificar se 109 testes passam nos 3 runtimes ─────────────
+  # ── Preflight: verificar se 122 testes passam nos 3 runtimes ─────────────
   test-matrix:
     name: "Preflight Tests (${{ matrix.runtime }})"
     runs-on: ubuntu-latest
@@ -575,10 +575,10 @@ O script de release orquestra todas as etapas do pipeline Quad-Sync a partir de 
 ### Referência completa de comandos
 
 ```bash
-# ── Executar a bateria completa de 109 testes nos 3 runtimes ────────────────
+# # ── Executar a bateria completa de 122 testes nos 3 runtimes ────────────────
 ./scripts/release.sh --check
 
-# ── Atualizar versão sincronamente nos 4 manifestos ─────────────────────────
+# ── Fazer bump síncrono da versão nos 4 manifestos ──────────────────────────
 #    Atualiza: pyproject.toml, packages/ts/package.json,
 #              packages/rust/Cargo.toml, src/jev_harness/__init__.py
 ./scripts/release.sh --bump 0.1.7
@@ -587,20 +587,20 @@ O script de release orquestra todas as etapas do pipeline Quad-Sync a partir de 
 #    Aborta se qualquer divergência de versão for detectada.
 ./scripts/release.sh --verify-sync
 
-# ── Publicar runtimes individuais ────────────────────────────────────────────
+# ── Publicar runtimes individuais ───────────────────────────────────────────
 ./scripts/release.sh --publish rust
 ./scripts/release.sh --publish npm
 ./scripts/release.sh --publish python
 
-# ── Criar tag Git e fazer push ───────────────────────────────────────────────
-#    Cria tag anotada vX.Y.Z e faz push para origin main com tags.
+# ── Criar tag Git e enviar ──────────────────────────────────────────────────
+#    Cria a tag anotada vX.Y.Z e envia para origin main com as tags.
 ./scripts/release.sh --git-tag 0.1.7
 ```
 
-### Sequência completa de 6 etapas de release
+### Sequência completa de release em 6 etapas
 
 ```bash
-# Etapa 1 — Todos os 109 testes devem passar
+# Etapa 1 — Todos os 122 testes devem passar
 ./scripts/release.sh --check
 
 # Etapa 2 — Atualizar versão nos 4 manifestos simultaneamente

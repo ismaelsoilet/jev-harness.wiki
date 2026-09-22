@@ -1040,8 +1040,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     // Gate 4: Verify step completion
     let verify = verify_step_completion(
-        "All 109 tests must pass",
-        "cargo test: 109 passed; 0 failed in 2.31s",
+        "All 122 tests must pass",
+        "cargo test: 122 passed; 0 failed in 2.31s",
         Some(&client),
     ).await?;
     println!("Verified:     {}", verify.is_verified);    // true

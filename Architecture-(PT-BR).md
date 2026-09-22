@@ -39,7 +39,7 @@ jev-harness/
 │       │   └── main.rs       # Binário CLI standalone (jev / jev-harness)
 │       └── Cargo.toml        # Apenas Tokio + Serde (sem deps pesadas)
 │
-├── tests/                    # Bateria de 109 testes (68 Python, 23 Rust, 18 TS)
+├── tests/                    # Bateria de 122 testes (73 Python, 25 Rust, 24 TS)
 ├── scripts/release.sh        # Automação de release quad-sync
 └── .github/workflows/        # Pipeline de CD do GitHub Actions
 ```
@@ -212,7 +212,7 @@ Todos os quatro registros devem estar sincronizados em todo momento:
 [Alteração de Código]
      │
      ▼
-[1. ./scripts/release.sh --check]   ← 109 testes em todos os 3 runtimes
+[1. ./scripts/release.sh --check]   ← 122 testes em todos os 3 runtimes
      │ (100% aprovados)
      ▼
 [2. ./scripts/release.sh --bump X.Y.Z]  ← bump em pyproject.toml, package.json, Cargo.toml, __init__.py

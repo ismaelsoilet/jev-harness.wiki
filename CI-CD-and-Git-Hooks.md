@@ -256,7 +256,7 @@ permissions:
   id-token: write      # npm OIDC trusted publishing (Sigstore provenance)
 
 jobs:
-  # ── Preflight: verify 109 tests pass across all 3 runtimes ───────────────
+  # ── Preflight: verify 122 tests pass across all 3 runtimes ───────────────
   test-matrix:
     name: "Preflight Tests (${{ matrix.runtime }})"
     runs-on: ubuntu-latest
@@ -575,7 +575,7 @@ The release script orchestrates all steps of the Quad-Sync pipeline from a singl
 ### Full command reference
 
 ```bash
-# ── Run the full 109-test battery across all 3 runtimes ─────────────────────
+# ── Run the full 122-test battery across all 3 runtimes ─────────────────────
 ./scripts/release.sh --check
 
 # ── Bump version synchronously across all 4 manifests ───────────────────────
@@ -600,7 +600,7 @@ The release script orchestrates all steps of the Quad-Sync pipeline from a singl
 ### Complete 6-step release sequence
 
 ```bash
-# Step 1 — All 109 tests must pass
+# Step 1 — All 122 tests must pass
 ./scripts/release.sh --check
 
 # Step 2 — Bump version in all 4 manifests simultaneously

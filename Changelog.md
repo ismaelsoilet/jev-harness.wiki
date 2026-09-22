@@ -9,7 +9,7 @@
 - 🛡️ **Expanded Direct Model Safeguards**: Auto-identifies non-reasoning direct execution models (`gpt-4o`, `gpt-4o-mini`, `gemini-2.5-flash`, `gemini-2.0-flash`, `claude-3-5-haiku`, `qwen-2.5-coder`, `llama-3.3`), injecting `{}` to prevent fatal HTTP 400 Bad Request parameter rejections across all 3 runtimes.
 - 🧠 **Active Session Context Tokens & Cache Risk Warning**: Added `--session-context-tokens` parameter to CLI and MCP tool. Emits proactive **HIGH CACHE RISK** advisory when session context exceeds 30,000 tokens.
 - 💻 **TypeScript CLI `reasoning-effort`**: Full native CLI command support matching Python and Rust.
-- 🧪 **Hardened Adversarial Heuristics & 109-Test Battery**: Hardened regex matching for Jest and Pytest logs. 100% pass across 109 tests (68 Python, 23 Rust, 18 TypeScript).
+- 🧪 **Hardened Adversarial Heuristics & 122-Test Battery**: Hardened regex matching for Jest and Pytest logs where `AssertionError` contains module names (guaranteeing `deep_logic` and `skip_llm=false`), preventing premature aborts on forward-progress implementation steps, and reaching 100% pass across 122 tests (73 Python, 25 Rust, 24 TypeScript).
 - 🌐 **OpenRouter & Provider Enhancements**: Updated OpenRouter fallback to `google/gemini-2.5-flash` with direct provider config.
 
 ---
@@ -48,7 +48,7 @@
 - 🛡️ **Proteções de Modelos Diretos Expandidas**: Identifica automaticamente modelos de execução direta sem raciocínio (`gpt-4o`, `gpt-4o-mini`, `gemini-2.5-flash`, `gemini-2.0-flash`, `claude-3-5-haiku`, `qwen-2.5-coder`, `llama-3.3`), injetando `{}` para prevenir rejeições fatais de parâmetros HTTP 400 Bad Request nos 3 runtimes.
 - 🧠 **Tokens de Contexto de Sessão Ativa & Aviso de Risco de Cache**: Adicionado parâmetro `--session-context-tokens` à CLI e à ferramenta MCP. Emite aviso proativo de **ALTO RISCO DE CACHE** quando o contexto da sessão excede 30.000 tokens.
 - 💻 **CLI TypeScript `reasoning-effort`**: Suporte completo nativo a comando CLI, equivalente ao Python e Rust.
-- 🧪 **Heurísticas Adversariais Reforçadas & Bateria de 109 Testes**: Correspondência de regex reforçada para logs do Jest e Pytest. 100% de aprovação em 109 testes (68 Python, 23 Rust, 18 TypeScript).
+- 🧪 **Heurísticas Adversariais Reforçadas & Bateria de 122 Testes**: Correspondência de regex reforçada para logs do Jest e Pytest (garantindo `deep_logic` e `skip_llm=false` onde `AssertionError` contém nomes de módulos). 100% de aprovação em 122 testes (73 Python, 25 Rust, 24 TypeScript).
 - 🌐 **OpenRouter & Melhorias de Provedor**: Fallback do OpenRouter atualizado para `google/gemini-2.5-flash` com config direta de provedor.
 
 ---
